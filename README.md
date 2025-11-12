@@ -1,2 +1,2 @@
 # first_repo
-It is about deep learning
+It is about word embedding
